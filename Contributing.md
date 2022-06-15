@@ -11,7 +11,7 @@ will reduce work for all of us and increases the chance of your changes being me
 
 If you are fixing a bug, you probably already know which library/repository you need to contribute to. If you want to add a new feature, have a look at the different repositories at https://github.com/biocpp and pick the repository (starting with "biocpp-") that seems most adequate. Open an issue or a discussion there to make sure it is indeed the right place to contribute to. Then follow the pull request workflow described below.
 
-If you want to contribute an entire new module to BioC++, please follow the guide on [[New BioC++ modules]] instead.
+If you want to contribute an entire new module to BioC++, please follow the guide on [[New BioCpp modules]] instead.
 
 # Pull request workflow
 
